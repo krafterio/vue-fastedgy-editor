@@ -19,7 +19,7 @@
         "build": "vue-tsc -p tsconfig.json",
         "lint": "npm run build && oxlint . --type-aware",
         "fix": "oxlint --fix",
-        "format": "oxfmt --write index.js labels.js icons components composables extensions features locales markdown menu render tests vitest.config.js vitest.browser.config.js",
+        "format": "oxfmt --write index.js labels.js icons components composables extensions features translations markdown menu render tests vitest.config.js vitest.browser.config.js",
         "fcl": "npm run fix && npm run format && npm run lint",
         "test": "vitest run && vitest run --config vitest.browser.config.js",
         "test:watch": "vitest",
